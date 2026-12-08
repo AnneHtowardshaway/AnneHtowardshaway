@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 910 170" width="100%" height="170" role="img" aria-label="Cognitive Awakening and Engineering Loop">
+  <style>
+    .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .font-mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+  </style>
+  <rect x="1" y="1" width="908" height="168" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2" />
+  
+  <g transform="translate(22, 22)">
+    <rect x="0" y="0" width="204" height="126" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
+    <rect x="0" y="0" width="204" height="3.5" rx="2" fill="#E11D48" />
+    <text x="16" y="26" class="font-mono" font-size="10.5" font-weight="700" fill="#E11D48" letter-spacing="0.6">01 / FRACTURE</text>
+    <text x="16" y="54" class="font-sans" font-size="17" font-weight="700" fill="#0F172A">认知撕裂</text>
+    <text x="16" y="80" class="font-sans" font-size="12" fill="#475569">触碰高维视野，打破廉价自洽</text>
+    <line x1="16" y1="94" x2="188" y2="94" stroke="#CBD5E1" stroke-width="1" />
+    <text x="16" y="112" class="font-mono" font-size="10.5" fill="#64748B">&gt; Detect legacy bottlenecks</text>
+  </g>
+
+  <g transform="translate(229, 80)">
+    <line x1="0" y1="5" x2="12" y2="5" stroke="#E11D48" stroke-width="1.6" stroke-dasharray="2 2" />
+    <polygon points="10,1 16,5 10,9" fill="#E11D48" />
+  </g>
+
+  <g transform="translate(244, 22)">
+    <rect x="0" y="0" width="204" height="126" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
+    <rect x="0" y="0" width="204" height="3.5" rx="2" fill="#D97706" />
+    <text x="16" y="26" class="font-mono" font-size="10.5" font-weight="700" fill="#D97706" letter-spacing="0.6">02 / DECONSTRUCT</text>
+    <text x="16" y="54" class="font-sans" font-size="17" font-weight="700" fill="#0F172A">推翻旧知</text>
+    <text x="16" y="80" class="font-sans" font-size="12" fill="#475569">审视既有偏见，卸载陈旧范式</text>
+    <line x1="16" y1="94" x2="188" y2="94" stroke="#CBD5E1" stroke-width="1" />
+    <text x="16" y="112" class="font-mono" font-size="10.5" fill="#64748B">&gt; Decouple rigid abstractions</text>
+  </g>
+
+  <g transform="translate(451, 80)">
+    <line x1="0" y1="5" x2="12" y2="5" stroke="#D97706" stroke-width="1.6" stroke-dasharray="2 2" />
+    <polygon points="10,1 16,5 10,9" fill="#D97706" />
+  </g>
+
+  <g transform="translate(466, 22)">
+    <rect x="0" y="0" width="204" height="126" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
+    <rect x="0" y="0" width="204" height="3.5" rx="2" fill="#0284C7" />
+    <text x="16" y="26" class="font-mono" font-size="10.5" font-weight="700" fill="#0284C7" letter-spacing="0.6">03 / SYNTHESIZE</text>
+    <text x="16" y="54" class="font-sans" font-size="17" font-weight="700" fill="#0F172A">消化碰撞</text>
+    <text x="16" y="80" class="font-sans" font-size="12" fill="#475569">多维逻辑交锋，内化异质洞见</text>
+    <line x1="16" y1="94" x2="188" y2="94" stroke="#CBD5E1" stroke-width="1" />
+    <text x="16" y="112" class="font-mono" font-size="10.5" fill="#64748B">&gt; Verify cross-stack kernels</text>
+  </g>
+
+  <g transform="translate(673, 80)">
+    <line x1="0" y1="5" x2="12" y2="5" stroke="#0284C7" stroke-width="1.6" stroke-dasharray="2 2" />
+    <polygon points="10,1 16,5 10,9" fill="#0284C7" />
+  </g>
+
+  <g transform="translate(688, 22)">
+    <rect x="0" y="0" width="204" height="126" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
+    <rect x="0" y="0" width="204" height="3.5" rx="2" fill="#059669" />
+    <text x="16" y="26" class="font-mono" font-size="10.5" font-weight="700" fill="#059669" letter-spacing="0.6">04 / AWAKEN</text>
+    <text x="16" y="54" class="font-sans" font-size="17" font-weight="700" fill="#0F172A">重塑新维</text>
+    <text x="16" y="80" class="font-sans" font-size="12" fill="#475569">锻造底层觉醒，交付纯粹器物</text>
+    <line x1="16" y1="94" x2="188" y2="94" stroke="#CBD5E1" stroke-width="1" />
+    <text x="16" y="112" class="font-mono" font-size="10.5" fill="#64748B">&gt; Ship high-order systems</text>
+  </g>
+</svg>
